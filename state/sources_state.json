@@ -3,33 +3,33 @@
   "baselined": true,
   "company": "1Password",
   "consecutive_failures": 0,
-  "last_job_count": 71,
+  "last_job_count": 67,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:applied": {
   "baselined": true,
   "company": "Applied Intuition",
   "consecutive_failures": 0,
-  "last_job_count": 305,
+  "last_job_count": 275,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:benchling": {
   "baselined": true,
   "company": "Benchling",
   "consecutive_failures": 0,
-  "last_job_count": 59,
+  "last_job_count": 56,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:cerebras": {
   "baselined": true,
   "company": "Cerebras",
   "consecutive_failures": 0,
-  "last_job_count": 109,
+  "last_job_count": 113,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:character": {
   "baselined": true,
@@ -37,28 +37,28 @@
   "consecutive_failures": 0,
   "last_job_count": 13,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:clickup": {
   "baselined": true,
   "company": "ClickUp",
   "consecutive_failures": 0,
-  "last_job_count": 51,
+  "last_job_count": 50,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:cohere": {
   "baselined": true,
   "company": "Cohere",
   "consecutive_failures": 0,
-  "last_job_count": 109,
+  "last_job_count": 110,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:cursor": {
   "baselined": true,
   "company": "Cursor (Anysphere)",
-  "consecutive_failures": 13,
+  "consecutive_failures": 14,
   "last_error": "2026-12-09: HTTPError: HTTP Error 404: Not Found",
   "last_job_count": 87,
   "last_ok": "2026-11-29",
@@ -70,7 +70,7 @@
   "consecutive_failures": 0,
   "last_job_count": 13,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:ibotta": {
   "baselined": true,
@@ -78,15 +78,15 @@
   "consecutive_failures": 0,
   "last_job_count": 37,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:instructure": {
   "baselined": true,
   "company": "Instructure",
   "consecutive_failures": 0,
-  "last_job_count": 53,
+  "last_job_count": 51,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:miro": {
   "baselined": true,
@@ -94,39 +94,39 @@
   "consecutive_failures": 0,
   "last_job_count": 12,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:notion": {
   "baselined": true,
   "company": "Notion",
   "consecutive_failures": 0,
-  "last_job_count": 172,
+  "last_job_count": 171,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:openai": {
   "baselined": true,
   "company": "OpenAI",
   "consecutive_failures": 0,
-  "last_job_count": 882,
+  "last_job_count": 877,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:opengov": {
   "baselined": true,
   "company": "OpenGov",
   "consecutive_failures": 0,
-  "last_job_count": 85,
+  "last_job_count": 84,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:pariveda": {
   "baselined": true,
   "company": "Pariveda Solutions",
   "consecutive_failures": 0,
-  "last_job_count": 20,
+  "last_job_count": 18,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:perplexity": {
   "baselined": true,
@@ -134,63 +134,63 @@
   "consecutive_failures": 0,
   "last_job_count": 146,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:plaid": {
   "baselined": true,
   "company": "Plaid",
   "consecutive_failures": 0,
-  "last_job_count": 139,
+  "last_job_count": 138,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:quadric": {
   "baselined": true,
   "company": "Quadric",
   "consecutive_failures": 0,
-  "last_job_count": 17,
+  "last_job_count": 18,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:ramp": {
   "baselined": true,
   "company": "Ramp",
   "consecutive_failures": 0,
-  "last_job_count": 187,
+  "last_job_count": 188,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:skydio": {
   "baselined": true,
   "company": "Skydio",
   "consecutive_failures": 0,
-  "last_job_count": 187,
+  "last_job_count": 186,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:snowflake": {
   "baselined": true,
   "company": "Snowflake",
   "consecutive_failures": 0,
-  "last_job_count": 419,
+  "last_job_count": 412,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:vanta": {
   "baselined": true,
   "company": "Vanta",
   "consecutive_failures": 0,
-  "last_job_count": 47,
+  "last_job_count": 49,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "ashby:whoop": {
   "baselined": true,
   "company": "Whoop",
   "consecutive_failures": 0,
-  "last_job_count": 106,
+  "last_job_count": 105,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:affirm": {
   "baselined": true,
@@ -198,111 +198,111 @@
   "consecutive_failures": 0,
   "last_job_count": 225,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:agilysys": {
   "baselined": true,
   "company": "Agilysys",
   "consecutive_failures": 0,
-  "last_job_count": 11,
+  "last_job_count": 12,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:airbnb": {
   "baselined": true,
   "company": "Airbnb",
   "consecutive_failures": 0,
-  "last_job_count": 186,
+  "last_job_count": 183,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:airtable": {
   "baselined": true,
   "company": "Airtable",
   "consecutive_failures": 0,
-  "last_job_count": 9,
+  "last_job_count": 12,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:akunacapital": {
   "baselined": true,
   "company": "Akuna Capital",
   "consecutive_failures": 0,
-  "last_job_count": 30,
+  "last_job_count": 32,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:alarmcom": {
   "baselined": true,
   "company": "Alarm.com",
   "consecutive_failures": 0,
-  "last_job_count": 82,
+  "last_job_count": 86,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:americaninstitutesforresearch": {
   "baselined": true,
   "company": "American Institutes for Research",
   "consecutive_failures": 0,
-  "last_job_count": 10,
+  "last_job_count": 11,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:andurilindustries": {
   "baselined": true,
   "company": "Anduril Industries",
   "consecutive_failures": 0,
-  "last_job_count": 2625,
+  "last_job_count": 2632,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:anthropic": {
   "baselined": true,
   "company": "Anthropic",
   "consecutive_failures": 0,
-  "last_job_count": 681,
+  "last_job_count": 683,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:appian": {
   "baselined": true,
   "company": "Appian",
   "consecutive_failures": 0,
-  "last_job_count": 156,
+  "last_job_count": 155,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:asana": {
   "baselined": true,
   "company": "Asana",
   "consecutive_failures": 0,
-  "last_job_count": 105,
+  "last_job_count": 110,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:asteralabs": {
   "baselined": true,
   "company": "Astera Labs",
   "consecutive_failures": 0,
-  "last_job_count": 184,
+  "last_job_count": 177,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:axon": {
   "baselined": true,
   "company": "Axon",
   "consecutive_failures": 0,
-  "last_job_count": 462,
+  "last_job_count": 461,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:block": {
   "baselined": true,
   "company": "Block",
   "consecutive_failures": 0,
-  "last_job_count": 183,
+  "last_job_count": 182,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:botauto": {
   "baselined": true,
@@ -310,15 +310,15 @@
   "consecutive_failures": 0,
   "last_job_count": 19,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:brex": {
   "baselined": true,
   "company": "Brex",
   "consecutive_failures": 0,
-  "last_job_count": 264,
+  "last_job_count": 271,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:calendly": {
   "baselined": true,
@@ -326,7 +326,7 @@
   "consecutive_failures": 0,
   "last_job_count": 2,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:callrail": {
   "baselined": true,
@@ -334,7 +334,7 @@
   "consecutive_failures": 0,
   "last_job_count": 15,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:cambridgemobiletelematics": {
   "baselined": true,
@@ -342,36 +342,36 @@
   "consecutive_failures": 0,
   "last_job_count": 17,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:carta": {
   "baselined": true,
   "company": "Carta",
   "consecutive_failures": 0,
-  "last_job_count": 75,
+  "last_job_count": 66,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:charterup": {
   "baselined": true,
   "company": "CharterUP",
   "consecutive_failures": 0,
-  "last_job_count": 23,
+  "last_job_count": 24,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:chime": {
   "baselined": true,
   "company": "Chime",
   "consecutive_failures": 0,
-  "last_job_count": 78,
+  "last_job_count": 75,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:cirruslogic": {
   "baselined": true,
   "company": "Cirrus Logic",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "last_error": "2026-12-09: HTTPError: HTTP Error 404: Not Found",
   "last_job_count": 14,
   "last_ok": "2026-12-06",
@@ -383,39 +383,39 @@
   "consecutive_failures": 0,
   "last_job_count": 545,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:coinbase": {
   "baselined": true,
   "company": "Coinbase",
   "consecutive_failures": 0,
-  "last_job_count": 255,
+  "last_job_count": 253,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:coursera": {
   "baselined": true,
   "company": "Coursera",
   "consecutive_failures": 0,
-  "last_job_count": 43,
+  "last_job_count": 45,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:databricks": {
   "baselined": true,
   "company": "Databricks",
   "consecutive_failures": 0,
-  "last_job_count": 819,
+  "last_job_count": 823,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:datadog": {
   "baselined": true,
   "company": "Datadog",
   "consecutive_failures": 0,
-  "last_job_count": 395,
+  "last_job_count": 390,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:discord": {
   "baselined": true,
@@ -423,63 +423,63 @@
   "consecutive_failures": 0,
   "last_job_count": 29,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:doordashusa": {
   "baselined": true,
   "company": "DoorDash",
   "consecutive_failures": 0,
-  "last_job_count": 405,
+  "last_job_count": 400,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:drivewealth": {
   "baselined": true,
   "company": "DriveWealth",
   "consecutive_failures": 0,
-  "last_job_count": 30,
+  "last_job_count": 29,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:dropbox": {
   "baselined": true,
   "company": "Dropbox",
   "consecutive_failures": 0,
-  "last_job_count": 83,
+  "last_job_count": 92,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:duolingo": {
   "baselined": true,
   "company": "Duolingo",
   "consecutive_failures": 0,
-  "last_job_count": 62,
+  "last_job_count": 63,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:elastic": {
   "baselined": true,
   "company": "Elastic",
   "consecutive_failures": 0,
-  "last_job_count": 362,
+  "last_job_count": 354,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:epicgames": {
   "baselined": true,
   "company": "Epic Games",
   "consecutive_failures": 0,
-  "last_job_count": 113,
+  "last_job_count": 112,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:esri": {
   "baselined": true,
   "company": "Esri",
   "consecutive_failures": 0,
-  "last_job_count": 451,
+  "last_job_count": 449,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:fastly": {
   "baselined": true,
@@ -487,23 +487,23 @@
   "consecutive_failures": 0,
   "last_job_count": 52,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:figma": {
   "baselined": true,
   "company": "Figma",
   "consecutive_failures": 0,
-  "last_job_count": 144,
+  "last_job_count": 147,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:fivetran": {
   "baselined": true,
   "company": "Fivetran",
   "consecutive_failures": 0,
-  "last_job_count": 176,
+  "last_job_count": 179,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:flatironhealth": {
   "baselined": true,
@@ -511,31 +511,31 @@
   "consecutive_failures": 0,
   "last_job_count": 27,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:flexport": {
   "baselined": true,
   "company": "Flexport",
   "consecutive_failures": 0,
-  "last_job_count": 220,
+  "last_job_count": 219,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:florencehealthcare": {
   "baselined": true,
   "company": "Florence Healthcare",
   "consecutive_failures": 0,
-  "last_job_count": 10,
+  "last_job_count": 9,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:formlabs": {
   "baselined": true,
   "company": "Formlabs",
   "consecutive_failures": 0,
-  "last_job_count": 274,
+  "last_job_count": 279,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:gassouth": {
   "baselined": true,
@@ -543,31 +543,31 @@
   "consecutive_failures": 0,
   "last_job_count": 0,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:genevatrading": {
   "baselined": true,
   "company": "Geneva Trading",
   "consecutive_failures": 0,
-  "last_job_count": 11,
+  "last_job_count": 10,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:geotab": {
   "baselined": true,
   "company": "Geotab (US)",
   "consecutive_failures": 0,
-  "last_job_count": 50,
+  "last_job_count": 47,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:gitlab": {
   "baselined": true,
   "company": "GitLab",
   "consecutive_failures": 0,
-  "last_job_count": 232,
+  "last_job_count": 233,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:gleanwork": {
   "baselined": true,
@@ -575,15 +575,15 @@
   "consecutive_failures": 0,
   "last_job_count": 112,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:godaddy": {
   "baselined": true,
   "company": "GoDaddy",
   "consecutive_failures": 0,
-  "last_job_count": 23,
+  "last_job_count": 21,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:goodr": {
   "baselined": true,
@@ -591,15 +591,15 @@
   "consecutive_failures": 0,
   "last_job_count": 7,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:gusto": {
   "baselined": true,
   "company": "Gusto",
   "consecutive_failures": 0,
-  "last_job_count": 81,
+  "last_job_count": 80,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:hivefinancialsystems": {
   "baselined": true,
@@ -607,23 +607,23 @@
   "consecutive_failures": 0,
   "last_job_count": 7,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:hubspotjobs": {
   "baselined": true,
   "company": "HubSpot",
   "consecutive_failures": 0,
-  "last_job_count": 60,
+  "last_job_count": 51,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:imc": {
   "baselined": true,
   "company": "IMC Trading",
   "consecutive_failures": 0,
-  "last_job_count": 140,
+  "last_job_count": 139,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:incidentiq": {
   "baselined": true,
@@ -631,7 +631,7 @@
   "consecutive_failures": 0,
   "last_job_count": 2,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:indeed": {
   "baselined": true,
@@ -639,39 +639,39 @@
   "consecutive_failures": 0,
   "last_job_count": 0,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:instacart": {
   "baselined": true,
   "company": "Instacart",
   "consecutive_failures": 0,
-  "last_job_count": 107,
+  "last_job_count": 109,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:ixllearning": {
   "baselined": true,
   "company": "IXL Learning",
   "consecutive_failures": 0,
-  "last_job_count": 112,
+  "last_job_count": 111,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:janestreet": {
   "baselined": true,
   "company": "Jane Street",
   "consecutive_failures": 0,
-  "last_job_count": 223,
+  "last_job_count": 222,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:jumptrading": {
   "baselined": true,
   "company": "Jump Trading",
   "consecutive_failures": 0,
-  "last_job_count": 75,
+  "last_job_count": 74,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:khanacademy": {
   "baselined": true,
@@ -679,7 +679,7 @@
   "consecutive_failures": 0,
   "last_job_count": 6,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:klaviyo": {
   "baselined": true,
@@ -687,15 +687,15 @@
   "consecutive_failures": 0,
   "last_job_count": 125,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:komodohealth": {
   "baselined": true,
   "company": "Komodo Health",
   "consecutive_failures": 0,
-  "last_job_count": 17,
+  "last_job_count": 18,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:lilasciences": {
   "baselined": true,
@@ -703,31 +703,31 @@
   "consecutive_failures": 0,
   "last_job_count": 110,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:lucidmotors": {
   "baselined": true,
   "company": "Lucid Motors",
   "consecutive_failures": 0,
-  "last_job_count": 536,
+  "last_job_count": 540,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:lyft": {
   "baselined": true,
   "company": "Lyft",
   "consecutive_failures": 0,
-  "last_job_count": 140,
+  "last_job_count": 141,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:mongodb": {
   "baselined": true,
   "company": "MongoDB",
   "consecutive_failures": 0,
-  "last_job_count": 432,
+  "last_job_count": 440,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:nasdaq": {
   "baselined": true,
@@ -735,7 +735,7 @@
   "consecutive_failures": 0,
   "last_job_count": 124,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:newrelic": {
   "baselined": true,
@@ -743,7 +743,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:nextdoor": {
   "baselined": true,
@@ -751,47 +751,47 @@
   "consecutive_failures": 0,
   "last_job_count": 26,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:nintendo": {
   "baselined": true,
   "company": "Nintendo of America",
   "consecutive_failures": 0,
-  "last_job_count": 61,
+  "last_job_count": 60,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:nisc": {
   "baselined": true,
   "company": "NISC",
   "consecutive_failures": 0,
-  "last_job_count": 27,
+  "last_job_count": 28,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:nuro": {
   "baselined": true,
   "company": "Nuro",
   "consecutive_failures": 0,
-  "last_job_count": 92,
+  "last_job_count": 91,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:okta": {
   "baselined": true,
   "company": "Okta",
   "consecutive_failures": 0,
-  "last_job_count": 343,
+  "last_job_count": 347,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:onetrust": {
   "baselined": true,
   "company": "OneTrust",
   "consecutive_failures": 0,
-  "last_job_count": 100,
+  "last_job_count": 102,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:optiver": {
   "baselined": true,
@@ -799,79 +799,79 @@
   "consecutive_failures": 0,
   "last_job_count": 0,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:oscar": {
   "baselined": true,
   "company": "Oscar Health",
   "consecutive_failures": 0,
-  "last_job_count": 167,
+  "last_job_count": 164,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:peloton": {
   "baselined": true,
   "company": "Peloton",
   "consecutive_failures": 0,
-  "last_job_count": 48,
+  "last_job_count": 47,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:pinterest": {
   "baselined": true,
   "company": "Pinterest",
   "consecutive_failures": 0,
-  "last_job_count": 137,
+  "last_job_count": 132,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:point72": {
   "baselined": true,
   "company": "Point72",
   "consecutive_failures": 0,
-  "last_job_count": 199,
+  "last_job_count": 200,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:prizepicks": {
   "baselined": true,
   "company": "PrizePicks",
   "consecutive_failures": 0,
-  "last_job_count": 24,
+  "last_job_count": 25,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:purestorage": {
   "baselined": true,
   "company": "Pure Storage",
   "consecutive_failures": 0,
-  "last_job_count": 449,
+  "last_job_count": 457,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:qualtrics": {
   "baselined": true,
   "company": "Qualtrics",
   "consecutive_failures": 0,
-  "last_job_count": 205,
+  "last_job_count": 212,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:reddit": {
   "baselined": true,
   "company": "Reddit",
   "consecutive_failures": 0,
-  "last_job_count": 175,
+  "last_job_count": 172,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:relativity": {
   "baselined": true,
   "company": "Relativity Space",
   "consecutive_failures": 0,
-  "last_job_count": 411,
+  "last_job_count": 408,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:relaypayments": {
   "baselined": true,
@@ -879,7 +879,7 @@
   "consecutive_failures": 0,
   "last_job_count": 2,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:riotgames": {
   "baselined": true,
@@ -887,15 +887,15 @@
   "consecutive_failures": 0,
   "last_job_count": 193,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:robinhood": {
   "baselined": true,
   "company": "Robinhood",
   "consecutive_failures": 0,
-  "last_job_count": 180,
+  "last_job_count": 184,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:roblox": {
   "baselined": true,
@@ -903,31 +903,31 @@
   "consecutive_failures": 0,
   "last_job_count": 259,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:rocketlab": {
   "baselined": true,
   "company": "Rocket Lab",
   "consecutive_failures": 0,
-  "last_job_count": 552,
+  "last_job_count": 553,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:rubrik": {
   "baselined": true,
   "company": "Rubrik",
   "consecutive_failures": 0,
-  "last_job_count": 235,
+  "last_job_count": 234,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:sagesure": {
   "baselined": true,
   "company": "SageSure",
   "consecutive_failures": 0,
-  "last_job_count": 21,
+  "last_job_count": 17,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:salesloft": {
   "baselined": true,
@@ -935,7 +935,7 @@
   "consecutive_failures": 0,
   "last_job_count": 18,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:samsara": {
   "baselined": true,
@@ -943,7 +943,7 @@
   "consecutive_failures": 0,
   "last_job_count": 313,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:samsungresearchamerica": {
   "baselined": true,
@@ -951,23 +951,23 @@
   "consecutive_failures": 0,
   "last_job_count": 24,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:samsungsemiconductor": {
   "baselined": true,
   "company": "Samsung Semiconductor (US)",
   "consecutive_failures": 0,
-  "last_job_count": 72,
+  "last_job_count": 69,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:scaleai": {
   "baselined": true,
   "company": "Scale AI",
   "consecutive_failures": 0,
-  "last_job_count": 160,
+  "last_job_count": 161,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:sigmacomputing": {
   "baselined": true,
@@ -975,7 +975,7 @@
   "consecutive_failures": 0,
   "last_job_count": 78,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:singlestore": {
   "baselined": true,
@@ -983,15 +983,15 @@
   "consecutive_failures": 0,
   "last_job_count": 39,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:smartsheet": {
   "baselined": true,
   "company": "Smartsheet",
   "consecutive_failures": 0,
-  "last_job_count": 82,
+  "last_job_count": 79,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:sofi": {
   "baselined": true,
@@ -999,15 +999,15 @@
   "consecutive_failures": 0,
   "last_job_count": 60,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:spacex": {
   "baselined": true,
   "company": "SpaceX",
   "consecutive_failures": 0,
-  "last_job_count": 3402,
+  "last_job_count": 3442,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:squarespace": {
   "baselined": true,
@@ -1015,23 +1015,23 @@
   "consecutive_failures": 0,
   "last_job_count": 22,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:stripe": {
   "baselined": true,
   "company": "Stripe",
   "consecutive_failures": 0,
-  "last_job_count": 737,
+  "last_job_count": 736,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:thenewyorktimes": {
   "baselined": true,
   "company": "The New York Times",
   "consecutive_failures": 0,
-  "last_job_count": 122,
+  "last_job_count": 119,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:theweathercompany": {
   "baselined": true,
@@ -1039,12 +1039,12 @@
   "consecutive_failures": 0,
   "last_job_count": 38,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:thoughtworks": {
   "baselined": true,
   "company": "Thoughtworks",
-  "consecutive_failures": 25,
+  "consecutive_failures": 26,
   "last_error": "2026-12-09: HTTPError: HTTP Error 404: Not Found",
   "last_job_count": 31,
   "last_ok": "2026-11-23",
@@ -1054,25 +1054,25 @@
   "baselined": true,
   "company": "Toast",
   "consecutive_failures": 0,
-  "last_job_count": 273,
+  "last_job_count": 275,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:torcrobotics": {
   "baselined": true,
   "company": "Torc Robotics",
   "consecutive_failures": 0,
-  "last_job_count": 45,
+  "last_job_count": 43,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:towerresearchcapital": {
   "baselined": true,
   "company": "Tower Research Capital",
   "consecutive_failures": 0,
-  "last_job_count": 92,
+  "last_job_count": 90,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:truveta": {
   "baselined": true,
@@ -1080,15 +1080,15 @@
   "consecutive_failures": 0,
   "last_job_count": 34,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:twilio": {
   "baselined": true,
   "company": "Twilio",
   "consecutive_failures": 0,
-  "last_job_count": 100,
+  "last_job_count": 110,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:twitch": {
   "baselined": true,
@@ -1096,39 +1096,39 @@
   "consecutive_failures": 0,
   "last_job_count": 50,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:uberfreight": {
   "baselined": true,
   "company": "Uber Freight",
   "consecutive_failures": 0,
-  "last_job_count": 93,
+  "last_job_count": 94,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:vercel": {
   "baselined": true,
   "company": "Vercel",
   "consecutive_failures": 0,
-  "last_job_count": 81,
+  "last_job_count": 79,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:verkada": {
   "baselined": true,
   "company": "Verkada",
   "consecutive_failures": 0,
-  "last_job_count": 345,
+  "last_job_count": 349,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:waymo": {
   "baselined": true,
   "company": "Waymo",
   "consecutive_failures": 0,
-  "last_job_count": 332,
+  "last_job_count": 331,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:wehrtyou": {
   "baselined": true,
@@ -1136,23 +1136,23 @@
   "consecutive_failures": 0,
   "last_job_count": 84,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:westernunion": {
   "baselined": true,
   "company": "Western Union",
   "consecutive_failures": 0,
-  "last_job_count": 3,
+  "last_job_count": 1,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "greenhouse:zscaler": {
   "baselined": true,
   "company": "Zscaler",
   "consecutive_failures": 0,
-  "last_job_count": 357,
+  "last_job_count": 358,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:finquery": {
   "baselined": true,
@@ -1160,7 +1160,7 @@
   "consecutive_failures": 0,
   "last_job_count": 7,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:greenlight": {
   "baselined": true,
@@ -1168,15 +1168,15 @@
   "consecutive_failures": 0,
   "last_job_count": 11,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:hermeus": {
   "baselined": true,
   "company": "Hermeus",
   "consecutive_failures": 0,
-  "last_job_count": 80,
+  "last_job_count": 79,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:kitware": {
   "baselined": true,
@@ -1184,15 +1184,15 @@
   "consecutive_failures": 0,
   "last_job_count": 22,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:palantir": {
   "baselined": true,
   "company": "Palantir Technologies",
   "consecutive_failures": 0,
-  "last_job_count": 308,
+  "last_job_count": 309,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:revenueanalytics": {
   "baselined": true,
@@ -1200,7 +1200,7 @@
   "consecutive_failures": 0,
   "last_job_count": 2,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:spotify": {
   "baselined": true,
@@ -1208,44 +1208,44 @@
   "consecutive_failures": 0,
   "last_job_count": 0,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:veeva": {
   "baselined": true,
   "company": "Veeva Systems",
   "consecutive_failures": 0,
-  "last_job_count": 883,
+  "last_job_count": 882,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "lever:zoox": {
   "baselined": true,
   "company": "Zoox",
   "consecutive_failures": 0,
-  "last_job_count": 248,
+  "last_job_count": 250,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "simplify:New-Grad-Positions": {
   "baselined": true,
   "company": "SimplifyJobs New Grad list",
   "consecutive_failures": 0,
-  "last_job_count": 266,
+  "last_job_count": 255,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "simplify:Summer2027-Internships": {
   "baselined": true,
   "company": "SimplifyJobs Internship list",
   "consecutive_failures": 0,
-  "last_job_count": 417,
+  "last_job_count": 432,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "workday:3m": {
   "baselined": true,
   "company": "3M",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 795,
   "last_ok": "2026-11-30",
@@ -1254,7 +1254,7 @@
  "workday:abbott": {
   "baselined": true,
   "company": "Abbott",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1999,
   "last_ok": "2026-11-30",
@@ -1263,7 +1263,7 @@
  "workday:accenture": {
   "baselined": true,
   "company": "Accenture",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2000,
   "last_ok": "2026-11-30",
@@ -1272,7 +1272,7 @@
  "workday:adobe": {
   "baselined": true,
   "company": "Adobe",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 259,
   "last_ok": "2026-11-30",
@@ -1281,7 +1281,7 @@
  "workday:aep": {
   "baselined": true,
   "company": "American Electric Power",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 212,
   "last_ok": "2026-12-06",
@@ -1290,7 +1290,7 @@
  "workday:allstate": {
   "baselined": true,
   "company": "Allstate",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 352,
   "last_ok": "2026-11-30",
@@ -1299,7 +1299,7 @@
  "workday:amat": {
   "baselined": true,
   "company": "Applied Materials",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2000,
   "last_ok": "2026-11-30",
@@ -1308,7 +1308,7 @@
  "workday:amgen": {
   "baselined": true,
   "company": "Amgen",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1701,
   "last_ok": "2026-11-30",
@@ -1317,7 +1317,7 @@
  "workday:analogdevices": {
   "baselined": true,
   "company": "Analog Devices",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 741,
   "last_ok": "2026-11-30",
@@ -1326,7 +1326,7 @@
  "workday:bah": {
   "baselined": true,
   "company": "Booz Allen Hamilton",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2000,
   "last_ok": "2026-11-30",
@@ -1335,7 +1335,7 @@
  "workday:blackrock": {
   "baselined": true,
   "company": "BlackRock",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 232,
   "last_ok": "2026-11-30",
@@ -1344,7 +1344,7 @@
  "workday:boeing": {
   "baselined": true,
   "company": "Boeing",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 712,
   "last_ok": "2026-11-30",
@@ -1353,7 +1353,7 @@
  "workday:bristolmyerssquibb": {
   "baselined": true,
   "company": "Bristol Myers Squibb",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 572,
   "last_ok": "2026-11-30",
@@ -1362,7 +1362,7 @@
  "workday:broadcom": {
   "baselined": true,
   "company": "Broadcom",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 473,
   "last_ok": "2026-11-30",
@@ -1371,7 +1371,7 @@
  "workday:cadence": {
   "baselined": true,
   "company": "Cadence Design Systems",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 705,
   "last_ok": "2026-11-30",
@@ -1381,14 +1381,14 @@
   "baselined": true,
   "company": "Capital One",
   "consecutive_failures": 0,
-  "last_job_count": 1308,
+  "last_job_count": 1312,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "workday:cat": {
   "baselined": true,
   "company": "Caterpillar",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 795,
   "last_ok": "2026-11-30",
@@ -1397,7 +1397,7 @@
  "workday:chevron": {
   "baselined": true,
   "company": "Chevron",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 98,
   "last_ok": "2026-11-30",
@@ -1406,7 +1406,7 @@
  "workday:chewy": {
   "baselined": true,
   "company": "Chewy",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 229,
   "last_ok": "2026-11-30",
@@ -1415,7 +1415,7 @@
  "workday:cigna": {
   "baselined": true,
   "company": "Cigna Group",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 487,
   "last_ok": "2026-11-30",
@@ -1424,7 +1424,7 @@
  "workday:citi": {
   "baselined": true,
   "company": "Citi",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2000,
   "last_ok": "2026-11-30",
@@ -1433,7 +1433,7 @@
  "workday:cmegroup": {
   "baselined": true,
   "company": "CME Group",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 75,
   "last_ok": "2026-11-30",
@@ -1442,7 +1442,7 @@
  "workday:coke": {
   "baselined": true,
   "company": "Coca-Cola Company",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 142,
   "last_ok": "2026-11-30",
@@ -1451,7 +1451,7 @@
  "workday:crowdstrike": {
   "baselined": true,
   "company": "CrowdStrike",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 446,
   "last_ok": "2026-11-30",
@@ -1460,7 +1460,7 @@
  "workday:cvshealth": {
   "baselined": true,
   "company": "CVS Health",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 4505,
   "last_ok": "2026-11-30",
@@ -1469,7 +1469,7 @@
  "workday:danaher": {
   "baselined": true,
   "company": "Danaher",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1488,
   "last_ok": "2026-11-30",
@@ -1478,7 +1478,7 @@
  "workday:dow": {
   "baselined": true,
   "company": "Dow",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 185,
   "last_ok": "2026-11-30",
@@ -1487,7 +1487,7 @@
  "workday:dukeenergy": {
   "baselined": true,
   "company": "Duke Energy",
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 64,
   "last_ok": "2026-12-04",
@@ -1496,7 +1496,7 @@
  "workday:ebay": {
   "baselined": true,
   "company": "eBay",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 268,
   "last_ok": "2026-11-30",
@@ -1505,7 +1505,7 @@
  "workday:elevancehealth": {
   "baselined": true,
   "company": "Elevance Health",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 223,
   "last_ok": "2026-11-30",
@@ -1514,7 +1514,7 @@
  "workday:equifax": {
   "baselined": true,
   "company": "Equifax",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 159,
   "last_ok": "2026-11-30",
@@ -1523,7 +1523,7 @@
  "workday:fmr": {
   "baselined": true,
   "company": "Fidelity Investments",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 847,
   "last_ok": "2026-11-30",
@@ -1532,7 +1532,7 @@
  "workday:freddiemac": {
   "baselined": true,
   "company": "Freddie Mac",
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 65,
   "last_ok": "2026-12-06",
@@ -1541,7 +1541,7 @@
  "workday:gdit": {
   "baselined": true,
   "company": "General Dynamics",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1349,
   "last_ok": "2026-11-30",
@@ -1550,7 +1550,7 @@
  "workday:geaerospace": {
   "baselined": true,
   "company": "GE Aerospace",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 595,
   "last_ok": "2026-11-30",
@@ -1559,7 +1559,7 @@
  "workday:gehc": {
   "baselined": true,
   "company": "GE HealthCare",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1099,
   "last_ok": "2026-11-30",
@@ -1568,7 +1568,7 @@
  "workday:generalmotors": {
   "baselined": true,
   "company": "General Motors",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 537,
   "last_ok": "2026-11-30",
@@ -1577,7 +1577,7 @@
  "workday:genpt": {
   "baselined": true,
   "company": "Genuine Parts Company",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2000,
   "last_ok": "2026-11-30",
@@ -1586,7 +1586,7 @@
  "workday:ghr": {
   "baselined": true,
   "company": "Bank of America",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1979,
   "last_ok": "2026-11-30",
@@ -1595,7 +1595,7 @@
  "workday:gilead": {
   "baselined": true,
   "company": "Gilead Sciences",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 395,
   "last_ok": "2026-11-30",
@@ -1604,7 +1604,7 @@
  "workday:globalfoundries": {
   "baselined": true,
   "company": "GlobalFoundries",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 885,
   "last_ok": "2026-11-30",
@@ -1613,7 +1613,7 @@
  "workday:globalhr": {
   "baselined": true,
   "company": "RTX",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2573,
   "last_ok": "2026-11-30",
@@ -1622,7 +1622,7 @@
  "workday:hdsupply": {
   "baselined": true,
   "company": "HD Supply",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 287,
   "last_ok": "2026-12-06",
@@ -1631,7 +1631,7 @@
  "workday:homedepot": {
   "baselined": true,
   "company": "The Home Depot",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 954,
   "last_ok": "2026-11-30",
@@ -1640,7 +1640,7 @@
  "workday:hp": {
   "baselined": true,
   "company": "HP Inc.",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 893,
   "last_ok": "2026-11-30",
@@ -1649,7 +1649,7 @@
  "workday:hpe": {
   "baselined": true,
   "company": "Hewlett Packard Enterprise",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1739,
   "last_ok": "2026-11-30",
@@ -1658,7 +1658,7 @@
  "workday:humana": {
   "baselined": true,
   "company": "Humana",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 323,
   "last_ok": "2026-11-30",
@@ -1667,7 +1667,7 @@
  "workday:illumina": {
   "baselined": true,
   "company": "Illumina",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 170,
   "last_ok": "2026-11-30",
@@ -1676,7 +1676,7 @@
  "workday:intel": {
   "baselined": true,
   "company": "Intel",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 945,
   "last_ok": "2026-11-30",
@@ -1685,7 +1685,7 @@
  "workday:jj": {
   "baselined": true,
   "company": "Johnson & Johnson",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1551,
   "last_ok": "2026-11-30",
@@ -1694,7 +1694,7 @@
  "workday:kla": {
   "baselined": true,
   "company": "KLA",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1193,
   "last_ok": "2026-11-30",
@@ -1703,7 +1703,7 @@
  "workday:leidos": {
   "baselined": true,
   "company": "Leidos",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2000,
   "last_ok": "2026-11-30",
@@ -1712,7 +1712,7 @@
  "workday:manh": {
   "baselined": true,
   "company": "Manhattan Associates",
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 41,
   "last_ok": "2026-12-07",
@@ -1721,7 +1721,7 @@
  "workday:marvell": {
   "baselined": true,
   "company": "Marvell Technology",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 421,
   "last_ok": "2026-11-30",
@@ -1730,7 +1730,7 @@
  "workday:mastercard": {
   "baselined": true,
   "company": "Mastercard",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 512,
   "last_ok": "2026-11-30",
@@ -1739,7 +1739,7 @@
  "workday:medtronic": {
   "baselined": true,
   "company": "Medtronic",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 816,
   "last_ok": "2026-11-30",
@@ -1748,7 +1748,7 @@
  "workday:micron": {
   "baselined": true,
   "company": "Micron Technology",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2464,
   "last_ok": "2026-11-30",
@@ -1757,7 +1757,7 @@
  "workday:modernatx": {
   "baselined": true,
   "company": "Moderna",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 239,
   "last_ok": "2026-11-30",
@@ -1766,7 +1766,7 @@
  "workday:motorolasolutions": {
   "baselined": true,
   "company": "Motorola Solutions",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 867,
   "last_ok": "2026-11-30",
@@ -1775,7 +1775,7 @@
  "workday:msd": {
   "baselined": true,
   "company": "Merck",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 681,
   "last_ok": "2026-11-30",
@@ -1784,7 +1784,7 @@
  "workday:nationwide": {
   "baselined": true,
   "company": "Nationwide",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 134,
   "last_ok": "2026-11-30",
@@ -1793,7 +1793,7 @@
  "workday:ngc": {
   "baselined": true,
   "company": "Northrop Grumman",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 3068,
   "last_ok": "2026-11-30",
@@ -1802,7 +1802,7 @@
  "workday:nike": {
   "baselined": true,
   "company": "Nike",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 588,
   "last_ok": "2026-11-30",
@@ -1811,7 +1811,7 @@
  "workday:nvidia": {
   "baselined": true,
   "company": "NVIDIA",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 2000,
   "last_ok": "2026-11-30",
@@ -1820,7 +1820,7 @@
  "workday:paypal": {
   "baselined": true,
   "company": "PayPal",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 386,
   "last_ok": "2026-11-30",
@@ -1829,7 +1829,7 @@
  "workday:pfizer": {
   "baselined": true,
   "company": "Pfizer",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 660,
   "last_ok": "2026-11-30",
@@ -1838,7 +1838,7 @@
  "workday:pru": {
   "baselined": true,
   "company": "Prudential Financial",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 174,
   "last_ok": "2026-11-30",
@@ -1847,7 +1847,7 @@
  "workday:rb": {
   "baselined": true,
   "company": "Federal Reserve Bank of Atlanta",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 136,
   "last_ok": "2026-11-30",
@@ -1856,7 +1856,7 @@
  "workday:rockwellautomation": {
   "baselined": true,
   "company": "Rockwell Automation",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 455,
   "last_ok": "2026-11-30",
@@ -1865,7 +1865,7 @@
  "workday:ryder": {
   "baselined": true,
   "company": "Ryder",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 408,
   "last_ok": "2026-11-30",
@@ -1875,14 +1875,14 @@
   "baselined": true,
   "company": "Salesforce",
   "consecutive_failures": 0,
-  "last_job_count": 1505,
+  "last_job_count": 1492,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "workday:snc": {
   "baselined": true,
   "company": "Sierra Nevada Corporation",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 390,
   "last_ok": "2026-11-30",
@@ -1891,7 +1891,7 @@
  "workday:statestreet": {
   "baselined": true,
   "company": "State Street",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 914,
   "last_ok": "2026-11-30",
@@ -1900,7 +1900,7 @@
  "workday:stryker": {
   "baselined": true,
   "company": "Stryker",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1464,
   "last_ok": "2026-11-30",
@@ -1909,7 +1909,7 @@
  "workday:target": {
   "baselined": true,
   "company": "Target",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1995,
   "last_ok": "2026-11-30",
@@ -1918,7 +1918,7 @@
  "workday:thermofisher": {
   "baselined": true,
   "company": "Thermo Fisher Scientific",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 362,
   "last_ok": "2026-11-30",
@@ -1927,7 +1927,7 @@
  "workday:tmobile": {
   "baselined": true,
   "company": "T-Mobile",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1999,
   "last_ok": "2026-11-30",
@@ -1936,7 +1936,7 @@
  "workday:transunion": {
   "baselined": true,
   "company": "TransUnion",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 187,
   "last_ok": "2026-11-30",
@@ -1945,7 +1945,7 @@
  "workday:travelers": {
   "baselined": true,
   "company": "Travelers",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 390,
   "last_ok": "2026-11-30",
@@ -1954,7 +1954,7 @@
  "workday:truist": {
   "baselined": true,
   "company": "Truist",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1261,
   "last_ok": "2026-11-30",
@@ -1963,7 +1963,7 @@
  "workday:trustage": {
   "baselined": true,
   "company": "TruStage",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 30,
   "last_ok": "2026-12-06",
@@ -1972,7 +1972,7 @@
  "workday:tsys": {
   "baselined": true,
   "company": "Global Payments",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 504,
   "last_ok": "2026-11-30",
@@ -1981,7 +1981,7 @@
  "workday:usaa": {
   "baselined": true,
   "company": "USAA",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 188,
   "last_ok": "2026-11-30",
@@ -1990,7 +1990,7 @@
  "workday:vanguard": {
   "baselined": true,
   "company": "Vanguard",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 312,
   "last_ok": "2026-11-30",
@@ -2000,14 +2000,14 @@
   "baselined": true,
   "company": "Verizon",
   "consecutive_failures": 0,
-  "last_job_count": 1102,
+  "last_job_count": 1138,
   "last_ok": "2026-12-09",
-  "last_ok_ts": "2026-12-09T06:08:59-05:00"
+  "last_ok_ts": "2026-12-09T21:55:28-05:00"
  },
  "workday:warnerbros": {
   "baselined": true,
   "company": "Warner Bros. Discovery",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 176,
   "last_ok": "2026-11-30",
@@ -2016,7 +2016,7 @@
  "workday:wf": {
   "baselined": true,
   "company": "Wells Fargo",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 1157,
   "last_ok": "2026-11-30",
@@ -2025,7 +2025,7 @@
  "workday:workday": {
   "baselined": true,
   "company": "Workday",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 324,
   "last_ok": "2026-11-30",
@@ -2034,7 +2034,7 @@
  "workday:zillow": {
   "baselined": true,
   "company": "Zillow",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 207,
   "last_ok": "2026-11-30",
@@ -2043,7 +2043,7 @@
  "workday:zoom": {
   "baselined": true,
   "company": "Zoom",
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "last_error": "2026-12-09: HTTPError: HTTP Error 429: Too Many Requests",
   "last_job_count": 47,
   "last_ok": "2026-11-30",
